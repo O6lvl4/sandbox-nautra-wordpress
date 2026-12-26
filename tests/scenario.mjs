@@ -33,6 +33,6 @@ export default async ({ app, page, step }) => {
   });
   await step('the front page shows it', async () => {
     await visit('/');
-    await app.locator('body.home').getByRole('link', { name: 'Nautra から公開' }).waitFor();
+    await app.locator('body.home').getByRole('link', { name: 'Nautra から公開', exact: true }).waitFor();
   });
 };
