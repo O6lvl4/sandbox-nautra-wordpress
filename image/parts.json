@@ -1,0 +1,1 @@
+[["alpine-minirootfs", "linux"], ["COPY /srv", "wordpress"], ["^WORKDIR", "wordpress"], ["", "php"]]

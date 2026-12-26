@@ -1,0 +1,7 @@
+{
+  "ID": "sandbox-nautra-wordpress",
+  "NAME": "WordPress",
+  "ACCENT": "#21759b",
+  "HINT": "ログイン：/wp-login.php で demo / demo（データはこのタブの中だけ）",
+  "HELP": "サーバーはありません。公式イメージの WordPress と PHP が、SQLite と一緒にこのタブの中で動きます。起動したら demo / demo でログインして、記事を書けます。初回は約85 MB を読み込みます。"
+}
