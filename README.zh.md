@@ -2,7 +2,7 @@
 
 [English](README.md) | [日本語](README.ja.md) | 中文
 
-**在线体验：https://o6lvl4.github.io/sandbox-nautra-wordpress/**（请在电脑上用新版 Chrome 或 Edge 打开）
+**在线体验：https://wordpress.nautra.dev/**（请在电脑上用新版 Chrome 或 Edge 打开）
 
 在 `php:8.4-cli-alpine` 上运行官方镜像中的 WordPress，并用 SQLite 代替 MySQL。无需为 WebAssembly 重新构建，直接以 Linux 镜像的形式在浏览器标签页中运行，也没有服务器。
 
@@ -12,7 +12,7 @@
 
 1. 页面以静态文件的形式下载 arm64 Linux 镜像
 2. Web Worker 中的 [Nautra](https://github.com/nautrahq/nautra) 启动镜像，并在运行时把 arm64 指令转换为 WebAssembly
-3. Service Worker 接收 `/sandbox-nautra-wordpress/app/` 下的所有请求，通过 HTTP 转交给镜像内的服务器
+3. Service Worker 接收 `/app/` 下的所有请求，通过 HTTP 转交给镜像内的服务器
 
 需要 WebAssembly 的 JSPI 功能。
 
