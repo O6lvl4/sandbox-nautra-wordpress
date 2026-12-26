@@ -1,35 +1,39 @@
 # WordPress on Nautra
 
-公式イメージの WordPress を `php:8.4-cli-alpine` で動かし、MySQL の代わりに SQLite につないだものを、Wasm 用に作り直さず、Linux のイメージのままブラウザの中で動かします。サーバーはありません。
+English | [日本語](README.ja.md) | [中文](README.zh.md)
 
-できること：`demo` / `demo` でログイン、記事を書いて公開。データはタブの中だけにあり、再読み込みで最初に戻ります。
+**Try it: https://o6lvl4.github.io/sandbox-nautra-wordpress/** (a recent Chrome or Edge on a computer)
 
-## 仕組み
+WordPress from its official image on `php:8.4-cli-alpine`, with SQLite in place of MySQL. It runs inside a browser tab from its Linux image, without a build for WebAssembly and without a server.
 
-1. ページが arm64 Linux のイメージを静的ファイルとして読み込む
-2. Web Worker の中の [Nautra](https://github.com/nautrahq/nautra) がイメージを起動し、arm64 の命令を WebAssembly に変換しながら動かす
-3. `/sandbox-nautra-wordpress/app/` への要求を Service Worker が受け取り、イメージの中のサーバーに HTTP で届ける
+You can log in with `demo` / `demo`; write and publish posts. The data lives in the tab only, and reloading resets it.
 
-WebAssembly の JSPI が必要です。パソコンの新しい Chrome か Edge で開いてください。
+## How it works
 
-## 動かす
+1. The page downloads an arm64 Linux image as static files.
+2. [Nautra](https://github.com/nautrahq/nautra), in a Web Worker, starts the image and translates its arm64 code to WebAssembly as it runs.
+3. A service worker takes every request under `/sandbox-nautra-wordpress/app/` and hands it over HTTP to the server inside the image.
 
-Node.js 24.19 以上と Docker が必要です。
+It needs JSPI, a feature of WebAssembly.
+
+## Run it yourself
+
+You need Node.js 24.19 or later, and Docker.
 
 ```sh
 npm install
-npm run image   # Linux イメージを作り、public/image/ に置く
+npm run image   # builds the Linux image into public/image/
 npm run build
 npm run preview -- --port 4173
-npm test        # 別の端末で。ブラウザで一通り操作する
+npm test        # in another terminal: uses the application in a browser
 ```
 
-## 構成
+## What is where
 
-- `image/`：`wp-config.php` とインストールの手順
-- `image/Dockerfile`：動かすイメージ
-- `engine/`：ブラウザ用の Nautra 0.9.1（Apache-2.0）。変えたところは `engine/README.md`
-- `web/`、`public/sw.js`：起動の画面と、要求の受け渡し
-- `site.config.js`、`page.json`：起動の画面に出す内容
+- `image/`: `wp-config.php`, the installation and the settings for running inside a page
+- `image/Dockerfile`: the image that runs
+- `engine/`: Nautra 0.9.1 for browsers (Apache-2.0); `engine/README.md` says what is changed
+- `web/`, `public/sw.js`: the page around the application, and the way requests take
+- `site.config.js`, `page.json`: what that page says
 
-ロゴは各プロジェクトのもので、使っているものを示すために載せています。Nautra のロゴは Aid-On の商標です。WordPress 公式のプロジェクトではありません。
+The logos belong to their projects and only name what is used here. The Nautra logo is a trademark of Aid-On. This is not an official WordPress project.

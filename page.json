@@ -2,6 +2,14 @@
   "ID": "sandbox-nautra-wordpress",
   "NAME": "WordPress",
   "ACCENT": "#21759b",
-  "HINT": "ログイン：/wp-login.php で demo / demo（データはこのタブの中だけ）",
-  "HELP": "サーバーはありません。公式イメージの WordPress と PHP が、SQLite と一緒にこのタブの中で動きます。起動したら demo / demo でログインして、記事を書けます。初回は約85 MB を読み込みます。"
+  "HINT": {
+    "en": "Log in at /wp-login.php with demo / demo. The data lives in this tab only",
+    "ja": "ログイン：/wp-login.php で demo / demo（データはこのタブの中だけ）",
+    "zh": "在 /wp-login.php 用 demo / demo 登录（数据只保存在此标签页）"
+  },
+  "HELP": {
+    "en": "There is no server. WordPress from its official image runs inside this tab with PHP and SQLite. Once it is up, log in with demo / demo and write a post. The first visit downloads about 87 MB.",
+    "ja": "サーバーはありません。公式イメージの WordPress と PHP が、SQLite と一緒にこのタブの中で動きます。起動したら demo / demo でログインして、記事を書けます。初回は約87 MB を読み込みます。",
+    "zh": "没有服务器。官方镜像中的 WordPress 和 PHP 与 SQLite 一起在此标签页中运行。启动后用 demo / demo 登录即可撰写文章。首次访问需下载约 87 MB。"
+  }
 }
