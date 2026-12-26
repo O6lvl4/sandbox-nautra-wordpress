@@ -14,8 +14,8 @@ export default {
   // What comes up in turn: how many pieces of arm64 code Nautra has translated by then (measured,
   // for the picture only), and what the server prints when it has.
   steps: [
-    { part: 'php', count: 1105, until: 'Development Server', say: { en: 'Starting PHP', ja: 'PHP を起動しています', zh: '正在启动 PHP' } },
-    { part: 'wordpress', count: 9850, say: { en: 'WordPress is making the first page', ja: 'WordPress が最初のページを作っています', zh: 'WordPress 正在生成首页' } }
+    { part: 'php', count: 620, until: 'Development Server', say: { en: 'Starting PHP', ja: 'PHP を起動しています', zh: '正在启动 PHP' } },
+    { part: 'wordpress', count: 6480, say: { en: 'WordPress is making the first page', ja: 'WordPress が最初のページを作っています', zh: 'WordPress 正在生成首页' } }
   ],
   parts: [
     { id: 'screen', name: { en: 'Screen', ja: '画面', zh: '画面' }, about: { en: 'Clicks and forms reach WordPress', ja: 'クリックもフォームも WordPress に届く', zh: '点击和表单都会送达 WordPress' }, colors: ['#ffffff', '#d5d0e2', '#c1bbd2'] },
