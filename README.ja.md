@@ -2,7 +2,7 @@
 
 [English](README.md) | 日本語 | [中文](README.zh.md)
 
-**試す：https://wordpress.nautra.dev/**（パソコンの新しい Chrome か Edge で開いてください）
+**試す：https://sandbox-wordpress.nautra.dev/**（パソコンの新しい Chrome か Edge で開いてください）
 
 公式イメージの WordPress を `php:8.4-cli-alpine` で動かし、MySQL の代わりに SQLite につないだものです。Wasm 用に作り直さず、Linux のイメージのままブラウザのタブの中で動きます。サーバーはありません。
 

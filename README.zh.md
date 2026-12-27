@@ -2,7 +2,7 @@
 
 [English](README.md) | [日本語](README.ja.md) | 中文
 
-**在线体验：https://wordpress.nautra.dev/**（请在电脑上用新版 Chrome 或 Edge 打开）
+**在线体验：https://sandbox-wordpress.nautra.dev/**（请在电脑上用新版 Chrome 或 Edge 打开）
 
 在 `php:8.4-cli-alpine` 上运行官方镜像中的 WordPress，并用 SQLite 代替 MySQL。无需为 WebAssembly 重新构建，直接以 Linux 镜像的形式在浏览器标签页中运行，也没有服务器。
 

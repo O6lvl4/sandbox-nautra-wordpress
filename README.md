@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md) | [中文](README.zh.md)
 
-**Try it: https://wordpress.nautra.dev/** (a recent Chrome or Edge on a computer)
+**Try it: https://sandbox-wordpress.nautra.dev/** (a recent Chrome or Edge on a computer)
 
 WordPress from its official image on `php:8.4-cli-alpine`, with SQLite in place of MySQL. It runs inside a browser tab from its Linux image, without a build for WebAssembly and without a server.
 
